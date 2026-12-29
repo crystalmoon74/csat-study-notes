@@ -1,6 +1,12 @@
 // 기록할 때는 아래 빈 따옴표 사이에 내용을 적습니다.
 // 같은 종류에 여러 항목을 기록하려면 { name, timing, note } 행을 복사합니다.
 // 공개 페이지에 올릴 수 있는 내용만 적어 주세요.
+const guidelines = [
+  { title: "공부 계획", note: "" },
+  { title: "공통 학습 루틴", note: "" },
+  { title: "모의고사와 복습", note: "" },
+];
+
 const subjects = [
   {
     id: "korean", title: "국어",
@@ -74,6 +80,13 @@ function element(tag, content, className) {
   if (content) node.textContent = content;
   if (className) node.className = className;
   return node;
+}
+
+const guidelineNotes = document.getElementById("guideline-notes");
+for (const { title, note } of guidelines) {
+  const card = element("article", "", "subject-card");
+  card.append(element("h3", title), element("p", note || "기록 예정", note ? "record-note" : "empty"));
+  guidelineNotes.append(card);
 }
 
 const subjectLinks = document.getElementById("subject-links");
