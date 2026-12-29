@@ -7,36 +7,48 @@ const subjects = [
     books: [{ name: "", timing: "", note: "" }],
     academy: [{ name: "", timing: "", note: "" }],
     lectures: [{ name: "", timing: "", note: "" }],
+    references: [{ name: "", timing: "", note: "" }],
+    tips: [{ note: "" }],
   },
   {
     id: "math", title: "수학",
     books: [{ name: "", timing: "", note: "" }],
     academy: [{ name: "", timing: "", note: "" }],
     lectures: [{ name: "", timing: "", note: "" }],
+    references: [{ name: "", timing: "", note: "" }],
+    tips: [{ note: "" }],
   },
   {
     id: "english", title: "영어",
     books: [{ name: "", timing: "", note: "" }],
     academy: [{ name: "", timing: "", note: "" }],
     lectures: [{ name: "", timing: "", note: "" }],
+    references: [{ name: "", timing: "", note: "" }],
+    tips: [{ note: "" }],
   },
   {
     id: "history", title: "한국사",
     books: [{ name: "", timing: "", note: "" }],
     academy: [{ name: "", timing: "", note: "" }],
     lectures: [{ name: "", timing: "", note: "" }],
+    references: [{ name: "", timing: "", note: "" }],
+    tips: [{ note: "" }],
   },
   {
-    id: "elective-1", title: "탐구 1",
+    id: "elective-1", title: "사회와문화",
     books: [{ name: "", timing: "", note: "" }],
     academy: [{ name: "", timing: "", note: "" }],
     lectures: [{ name: "", timing: "", note: "" }],
+    references: [{ name: "", timing: "", note: "" }],
+    tips: [{ note: "" }],
   },
   {
-    id: "elective-2", title: "탐구 2",
+    id: "elective-2", title: "지구과학2",
     books: [{ name: "", timing: "", note: "" }],
     academy: [{ name: "", timing: "", note: "" }],
     lectures: [{ name: "", timing: "", note: "" }],
+    references: [{ name: "", timing: "", note: "" }],
+    tips: [{ note: "" }],
   },
 ];
 
@@ -53,6 +65,8 @@ const categories = [
   ["books", "문제집"],
   ["academy", "학원"],
   ["lectures", "인강"],
+  ["references", "참고 서적"],
+  ["tips", "TIP"],
 ];
 
 function element(tag, content, className) {
