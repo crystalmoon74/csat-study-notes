@@ -54,7 +54,7 @@ h2 { font-size: clamp(1.55rem, 4vw, 2.25rem); letter-spacing: -.06em; }
 .subject-links a { border: 1px solid var(--line); padding: .27rem .8rem; border-radius: 999px; background: var(--white); text-decoration: none; font-size: .88rem; }
 .subject-links a:hover { background: var(--mint); }
 .subject-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-.guideline-grid { margin-top: 1rem; }
+.subject-grid.guideline-grid { grid-template-columns: minmax(0, 1fr); margin-top: 1rem; }
 .subject-card { padding: 1rem 1.15rem; background: var(--white); border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 1rem; }
 #korean, #math { grid-column: 1 / -1; }
 .subject-card:target { outline: 2px solid var(--green); outline-offset: 2px; }
