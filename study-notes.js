@@ -61,22 +61,6 @@ const subjects = [
       { note: "한국사는 반영 비율이 아주 낮으므로 현재 1~3등급이고 모의고사에서도 유지된다면 굳이 공부할 필요는 없다. 4등급 이하라면 하반기부터 한국사 인강을 조금씩 듣는 것을 추천한다." },
     ],
   },
-  {
-    id: "elective-1", title: "사회와문화",
-    books: [{ name: "", timing: "", note: "" }],
-    academy: [{ name: "", timing: "", note: "" }],
-    lectures: [{ name: "", timing: "", note: "" }],
-    references: [{ name: "", timing: "", note: "" }],
-    tips: [{ note: "" }],
-  },
-  {
-    id: "elective-2", title: "지구과학2",
-    books: [{ name: "", timing: "", note: "" }],
-    academy: [{ name: "", timing: "", note: "" }],
-    lectures: [{ name: "", timing: "", note: "" }],
-    references: [{ name: "", timing: "", note: "" }],
-    tips: [{ note: "" }],
-  },
 ];
 
 const periods = [
