@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>관리자 · 수능 공부 기록</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+  <script src="content.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body class="admin">
+  <header class="admin-bar">
+    <div class="wrap admin-bar-inner">
+      <h1>공부 기록 관리</h1>
+      <p id="status" role="status">불러오는 중…</p>
+      <a href="./" target="_blank" rel="noopener">사이트 보기</a>
+      <button id="save" class="primary" type="button" disabled>저장</button>
+    </div>
+  </header>
+  <main class="wrap admin-main">
+    <div id="notice" class="notice" role="alert" hidden></div>
+    <nav id="tabs" class="tabs" aria-label="수정할 섹션"></nav>
+    <form id="editor" autocomplete="off"></form>
+  </main>
+</body>
+</html>

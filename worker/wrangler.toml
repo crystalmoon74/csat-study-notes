@@ -1,0 +1,11 @@
+name = "csat-study-notes"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://crystalmoon74.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "csat-study-notes"
+database_id = "e69844ec-7aec-4498-95e3-016b072085ae"

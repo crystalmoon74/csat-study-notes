@@ -1,19 +1,26 @@
 # 수능 공부 기록
 
-수능 준비의 전체 가이드라인, 과목별 노하우, 기간별 학습 전략을 기록하는 GitHub Pages용 템플릿입니다. 작업 폴더에서 `index.html`을 열면 미리 볼 수 있습니다.
+수능 준비의 전체 가이드라인, 과목별 노하우, 기간별 학습 전략을 기록하는 사이트입니다. 화면은 GitHub Pages에서, 저장된 내용은 Cloudflare Workers와 D1에서 제공합니다.
 
-## 기록 업데이트
+## 내용 수정
 
-`study-notes.js` 위쪽의 `guidelines`, `subjects`, `periods`에서 빈 따옴표 안에 내용을 입력합니다.
+비밀값이 들어 있는 관리자 링크(`admin.html#비밀값`)를 열어 수정하고 **저장**을 누릅니다. 로그인은 필요 없으며, 사이트를 새로고침하면 바로 반영됩니다. 링크를 아는 사람은 누구나 수정할 수 있으니 공개된 곳에 적지 마세요.
 
-| 기록 | 입력 항목 |
+## 파일
+
+| 파일 | 역할 |
 | --- | --- |
-| `guidelines` | `title`에 항목 제목, `note`에 전체 가이드라인 내용 |
-| `books` / `academy` / `lectures` / `references` | `name`에 이름·제목, `timing`에 이용 시기, `note`에 활용법과 소감 |
-| `tips` | `note`에 과목별 공부 팁 |
-| `periods` | `goal`에 목표, `routine`에 학습 루틴, `review`에 도움이 된 점과 보완점 |
+| `index.html`, `study-notes.js`, `style.css` | 공개 사이트 |
+| `admin.html`, `admin.js`, `admin.css` | 관리자 페이지 |
+| `content.js` | 저장 서버 주소, 서버에 연결되지 않을 때 표시할 기본 내용 |
+| `worker/` | 저장 서버 |
 
-- 교재나 강의가 여러 개라면 해당 배열에 `{ name: "", timing: "", note: "" }`를 쉼표로 구분해 추가합니다. 팁을 여러 개 적으려면 `tips`에 `{ note: "" }`를 추가합니다.
-- 빈 항목은 화면에 ‘기록 예정’으로 표시됩니다. 연간 구간의 `months`와 `title`은 실제 일정에 맞게 바꿀 수 있습니다.
+관리자 페이지에서 저장한 내용은 `content.js`에 기록되지 않습니다. 저장 서버는 최근 50개 버전을 보관합니다.
 
-GitHub에서 `study-notes.js` 파일의 연필 아이콘을 눌러 수정하고 게시 브랜치에 커밋하면 GitHub Pages가 다시 배포됩니다.
+## 저장 서버 관리
+
+`worker` 폴더에서 실행합니다.
+
+- 서버 배포: `npx wrangler deploy`
+- 비밀값 변경(링크가 유출됐을 때): `npx wrangler secret put ADMIN_KEY`
+- PC에서 시험: `.dev.vars`에 `ADMIN_KEY`와 `ALLOWED_ORIGIN=http://localhost:8000`을 적고 `npx wrangler d1 execute csat-study-notes --local --file schema.sql`, `npx wrangler dev`를 차례로 실행합니다. 사이트는 저장소 폴더에서 `python -m http.server 8000`으로 엽니다.
