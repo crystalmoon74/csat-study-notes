@@ -56,6 +56,7 @@ h2 { font-size: clamp(1.55rem, 4vw, 2.25rem); letter-spacing: -.06em; }
 .subject-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .guideline-grid { margin-top: 1rem; }
 .subject-card { padding: 1rem 1.15rem; background: var(--white); border: 1px solid var(--line); border-radius: 12px; scroll-margin-top: 1rem; }
+#korean, #math { grid-column: 1 / -1; }
 .subject-card:target { outline: 2px solid var(--green); outline-offset: 2px; }
 h3 { font-size: 1.15rem; letter-spacing: -.035em; }
 .subject-card h3 { margin-bottom: .6rem; }
